@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <rect width="480" height="360" rx="24" fill="#f4f4f5"/>
+  <text x="32" y="48" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#71717a">ADIDAS</text>
+  <ellipse cx="245" cy="272" rx="190" ry="10" fill="#000" opacity="0.08"/>
+  <path d="M58 236 Q58 262 86 264 L404 264 Q432 262 432 240 L432 228 L58 228 Z" fill="#f4f4f5" stroke="#52525b" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M66 230 C60 198 76 170 112 160 L190 132 C214 124 232 106 248 92 L294 92 C302 120 320 140 352 150 L398 166 C426 178 434 204 432 230 Z" fill="#fafafa" stroke="#3f3f46" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M150 214 C210 198 282 162 336 122 C306 172 244 212 170 228 Z" fill="#e4e4e7" opacity="0.92"/>
+  <path d="M398 166 C418 152 424 132 418 112 L398 110 C400 130 396 150 388 160 Z" fill="#e4e4e7" opacity="0.85"/>
+  <g stroke="#a1a1aa" stroke-width="5" stroke-linecap="round">
+    <line x1="168" y1="150" x2="186" y2="162"/>
+    <line x1="190" y1="138" x2="208" y2="150"/>
+    <line x1="212" y1="124" x2="230" y2="136"/>
+    <line x1="232" y1="110" x2="250" y2="122"/>
+  </g>
+  <line x1="66" y1="232" x2="430" y2="232" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3"/>
+  <text x="240" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#18181b">Forum Low Blanco</text>
+  <text x="240" y="338" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#71717a">Ref. FY7755</text>
+</svg>

@@ -1,0 +1,1 @@
+const e=async()=>{throw Error(`Versión de PHP no incluida en la demo`)},t=e,n=e,r=async()=>!1;export{n as getIntlExtensionPath,t as getPHPLoaderModule,r as jspi};

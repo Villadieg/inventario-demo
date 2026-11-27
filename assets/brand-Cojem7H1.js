@@ -1,0 +1,1 @@
+var e=typeof window<`u`&&window.APP_CONFIG?.brand||{},t={name:e.name||`Tienda`,logo:e.logo||`/branding/logo.webp`,icon:e.icon||`/branding/icon-192.png`,tagline:e.tagline||`Inventario, ventas y vitrinas en un solo lugar.`};export{t};
